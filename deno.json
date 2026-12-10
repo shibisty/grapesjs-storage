@@ -1,0 +1,36 @@
+{
+  "name": "@shibisty/grapesjs-storage",
+  "version": "1.6.0",
+  "description": "GrapesJS custom fields: templates are groups of fields (string, number, date, text, HTML) made in a form; their fields are blocks, a page's data fills them. With grapesjs-site-pages: a template per page, a data form, data records in the page tree. IndexedDB or a REST server (openapi.yaml).",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "imports": {
+    "grapesjs": "npm:grapesjs@^0.21.13"
+  },
+  "unstable": [
+    "sloppy-imports"
+  ],
+  "nodeModulesDir": "none",
+  "minimumDependencyAge": 0,
+  "compilerOptions": {
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "noImplicitOverride": false
+  },
+  "publish": {
+    "include": [
+      "src",
+      "README.md",
+      "LICENSE"
+    ],
+    "exclude": [
+      "src/**/*.test.ts",
+      "src/**/*.spec.ts"
+    ]
+  }
+}
